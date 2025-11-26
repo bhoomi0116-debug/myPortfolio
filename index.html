@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home - My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .profile-image-container {
+      width: 150px; /* Adjust as needed */
+      height: 150px; /* Adjust as needed */
+      border-radius: 50%;
+      overflow: hidden;
+      position: relative; /* For z-index to work */
+      z-index: 1; /* Brings it to a higher layer */
+    }
+    .profile-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover; /* Crops the image to fit the container */
+    }
+  </style>
+</head>
+<body>
+  <div class="shapes">
+    <div class="shape-wrap" data-depth="0.06"><div class="shape shape-1"></div></div>
+    <div class="shape-wrap" data-depth="0.04"><div class="shape shape-2"></div></div>
+    <div class="shape-wrap" data-depth="0.05"><div class="shape shape-3"></div></div>
+    <div class="shape-wrap" data-depth="0.03"><div class="shape shape-4"></div></div>
+    <div class="shape-wrap" data-depth="0.06"><div class="shape shape-5"></div></div>
+    <div class="shape-wrap" data-depth="0.04"><div class="shape shape-6"></div></div>
+    <div class="shape-wrap" data-depth="0.02"><div class="shape shape-7"></div></div>
+  </div>
+  <header>
+    <h1>
+      <span class="header-emoji" aria-hidden="true">🌸</span>
+      Bhoomi Nalawade
+    </h1>
+    <div id="site-nav"></div>
+  </header>
+
+  <main class="page fade-in">
+    <section class="card">
+      <div class="intro-content">
+        <div class="profile-image-container">
+          <img src="images/pfp.jpg" alt="A profile picture of Bhoomi Nalawade" class="profile-image">
+        </div>
+        <div class="intro-text" style="position: relative; z-index: 0;">
+          <h2>Welcome to My Portfolio!</h2>
+          <p>Hi, I'm Bhoomi Nalawade. I'm a passionate developer and creator. Explore my work and feel free to get in touch!</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025|Bhoomi Nalawade|Made with 💜</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
